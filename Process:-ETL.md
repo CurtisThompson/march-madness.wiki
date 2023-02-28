@@ -4,6 +4,17 @@ Once each module has ran, a separate Python script is run to combine the feature
 
 # ETL Modules
 
+## Clutch Games
+
+**Data Inputs:** Kaggle  
+**Extra Parameters:** Max Win Gap (integer)  
+**Output File Name:** clutch_games.csv  
+**Output Features:** Season, TeamID, ClutchWins, ClutchLosses, ClutchRatio
+
+A clutch game is essentially a close game with a lot of pressure on both teams. In the code we define this as either a game that goes to overtime or a game with a very close final score. This closeness is defined by the max win gap parameter, which defaults to 3.
+
+Once we have filtered to only include clutch games, we can calculate how often each team wins or loses clutch games.
+
 ## Elo
 
 **Data Inputs:** Kaggle  
