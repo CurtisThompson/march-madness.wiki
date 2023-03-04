@@ -5,3 +5,5 @@ The process for making predictions on the current March Madness year is rather s
 2. The Trained Models. These models were saved after running `/src/model/evaluate.py`. There is a separate model for men's predictions and women's predictions.
 
 Once both of these objects are loaded in, the test dataset is subsetted to only include columns that were used in the training of the models. This subset is then passed through the models to get final predictions, which are saved back to file.
+
+Final predictions can then be submitted to the Kaggle competition using `/src/submission/kaggle_submission.py` - which relies on the Kaggle API.
