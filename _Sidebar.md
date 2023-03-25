@@ -6,6 +6,6 @@
 
 [Background](./Background)
 
-[Process](./Process)
+[Processes](./Process)
 
 [Techniques](./Technique)
