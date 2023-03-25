@@ -6,4 +6,4 @@
 
 [Process](./Process)
 
-[Technique](./Technique)
+[Techniques](./Technique)
