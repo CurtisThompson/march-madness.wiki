@@ -8,6 +8,8 @@ These pages document the source code and process for the march madness repositor
 
 2. [Configuration File](./Configuration-File)
 
-3. [Pipeline Processes](./Process)
+3. [Background](./Background)
 
-4. [Data Science Techniques](./Technique)
+4. [Pipeline Processes](./Process)
+
+5. [Data Science Techniques](./Technique)
