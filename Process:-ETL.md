@@ -35,6 +35,19 @@ The module uses a default K factor of 32, however this can be modified.
 
 The Five Thirty Eight module maps the yearly 538 rankings to the TeamIDs found in the Kaggle datasets. It achieves this by using the alternate spelling files for men's and women's teams from Kaggle. Currently this method maps all teams successfully; fuzzy matching can be considered in the future if the current method fails.
 
+## Form
+
+**Data Inputs:** Kaggle  
+**Extra Parameters:** Form Game Window (Integer), Form Game Similar (Integer)  
+**Output File Name:** team_form.csv  
+**Output Features:** Season, TeamID, G1, G2, G3, G4, G5, FormHarmonic, FormUniform
+
+The form module converts the recent form of a team into numeric values. Features G1, G2, G3, G4, and G5 are binary features which represent whether the nth most recent game was a win (i.e. G1 is a binary feature showing whether the most recent game was a win). FormHarmonic and FormUniform are numeric values between 0 and 1, where 1 indicates the team is in perfect form.
+
+The form game window parameter is how many games are represented in the FormHarmonic and FormUniform features. The form game similar parameter is how many recent games take the same weighting in the FormHarmonic feature.
+
+The FormHarmonic feature is calculated by using the harmonic series; however terms are positive if the game was won and negative if the game was lost. It is then normalised.
+
 ## Gender
 
 **Data Inputs:** Kaggle  
@@ -43,6 +56,15 @@ The Five Thirty Eight module maps the yearly 538 rankings to the TeamIDs found i
 **Output Features:** TeamID, Gender
 
 The purpose of the gender module is to compile a singular look-up table which shows whether each team plays on the MNCAA or WNCAA circuit, i.e. whether the team is a men's or women's team. This can be used as a feature for the model, or to separate data for different men's and women's models.
+
+## Massey
+
+**Data Inputs:** Kaggle  
+**Extra Parameters:** None  
+**Output File Name:** massey.csv  
+**Output Features:** Season, TeamID, MasseyMedian, MasseyMean, MasseyStd
+
+The Massey module calculates the median, mean, and standard deviation of Massey Ordinals for each team per season.
 
 ## Seeds
 
@@ -54,6 +76,15 @@ The purpose of the gender module is to compile a singular look-up table which sh
 The seed module extracts the seeding of each team for March Madness.
 
 The data from Kaggle contains a 3 or 4 character identifier for the seed. The first character is a letter containing the team's region. The second and third characters are the numerical seeding. The fourth character is optional, but indicates that the team qualified through the play-in (and so will be seeded 16th). Only the numerical seed (characters 2 and 3) are extracted.
+
+## Tournament Rounds
+
+**Data Inputs:** Kaggle  
+**Extra Parameters:** None  
+**Output File Name:** tournament_rounds.csv  
+**Output Features:** Season, TeamA, TeamB, Round
+
+The tournament rounds module calculates the earliest possible round where two teams will meet in March Madness. By using the tournament seedings, this can be calculated for every possible combination of teams before the tournament begins. Teams not found in the output file do not have a seeding so are presumed to not be in the tournament.
 
 ## Win Ratios
 
