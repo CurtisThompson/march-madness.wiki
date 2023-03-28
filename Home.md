@@ -36,4 +36,6 @@ See the image below for how data is displayed to the end user. After the user se
 
 ![dashboard](https://user-images.githubusercontent.com/16989865/228363926-4197ce63-de7b-46ad-a677-0897c800119d.png)
 
-A 2023 tournament solution was submitted to the annual Kaggle competition.
+A 2023 tournament solution was submitted to the annual Kaggle competition. Details on how the project can be modified for future tournaments is given on the [Editing The Project page](./Editing-The-Project).
+
+As well as building a complete end-to-end pipeline, efforts have been made to document the data science techniques used in the project. These can be seen on the [Data Science Techniques pages](./Technique).
